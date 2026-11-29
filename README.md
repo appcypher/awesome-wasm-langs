@@ -41,6 +41,7 @@ This repo contains a list of languages that currently compile to or have their V
   - [Ada](#ada)
   - [Berry](#berry)
   - [C4wa](#c4wa)
+  - [Clean Language](#clean-language)
   - [Coi](#coi)
   - [Crystal](#crystal)
   - [D](#d)
@@ -203,6 +204,14 @@ This repo contains a list of languages that currently compile to or have their V
 > Some of its most notable language features are uniqueness typing, dynamic typing, and generic functions.
 * [ABC interpreter](https://gitlab.com/clean-and-itasks/abc-interpreter) - interpreter for Clean's intermediate language ABC, with a WebAssembly version.
 * [iTasks](https://gitlab.com/clean-and-itasks/itasks-sdk) - integration of the above ABC interpreter with browser applications.
+
+--------------------
+
+### <a name="clean-language"></a>Clean Language <sup>[top⇈](#contents)</sup>
+> Clean Language is a readable, type-safe programming language designed for humans and AI to write together. It compiles only to WebAssembly and ships with a full-stack web framework and a server runtime.
+
+* [Clean Language](https://cleanlanguage.dev) - main website, tutorials and syntax reference.
+* [Compiler](https://github.com/Ivan-Pasco/clean-language-compiler-old) - compiler and language server, written in Rust.
 
 --------------------
 
