@@ -110,6 +110,7 @@ This repo contains a list of languages that currently compile to or have their V
 * [Blazor](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor) - a web UI framework using C#/Razor and HTML, running client-side via WebAssembly. Source is maintained on [ASP.Net Core](https://github.com/dotnet/aspnetcore) repo.
 * [Bolero](https://fsbolero.io/) - Bolero brings Blazor to F# developers with an easy to use Model-View-Update architecture, HTML combinators, hot reloaded templates, type-safe endpoints, advanced routing and remoting capabilities, and more.
 * [NativeAOT-LLVM](https://github.com/dotnet/runtimelab/tree/feature/NativeAOT-LLVM) - an experimental fork of the CoreCLR .NET runtime that compiles .NET applications into single-file executables, with the primary target being WASM
+* [NetWasm](https://github.com/zion-sati/NetWasm) - an ahead-of-time C# compiler that produces WASI 0.3 components for server hosts such as Wasmtime, Spin and wasmCloud, and modules with a JavaScript host for the browser.
 
 --------------------
 
