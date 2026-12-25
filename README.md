@@ -68,6 +68,7 @@ This repo contains a list of languages that currently compile to or have their V
   - [Swift](#swift)
   - [Tcl](#tcl)
   - [V](#v)
+  - [Velith](#velith)
   - [Virgil](#virgil)
   - [Wa](#wa)
   - [Wonkey](#wonkey)
@@ -693,6 +694,13 @@ This repo contains a list of languages that currently compile to or have their V
 > V is a statically typed compiled programming language designed for building maintainable software.
 
 * [V](https://github.com/vlang/v) - main repository. You can try it out [here](https://play.vlang.io/)
+
+--------------------
+
+### <a name="velith"></a>Velith <sup>[top⇈](#contents)</sup>
+> Velith is an open source language for apps, websites, AI training, heavy maths, animations and graphics. It compiles through C and to WebAssembly, and it carries machine-checked proofs, so a program can ship with a theorem that its own checker re-verifies.
+* [Velith](https://github.com/opencodepers/velith) - main repository.
+* [Playground](https://opencodepers.github.io/velith/playground.html) - compiles real Velith to WebAssembly in the browser.
 
 --------------------
 
