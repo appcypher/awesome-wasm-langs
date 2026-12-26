@@ -84,11 +84,11 @@ This repo contains a list of languages that currently compile to or have their V
   - [MoonBit](#moonbit)
   - [Nerd](#nerd)
   - [Nim](#nim)
-  - [Nori](#nori)
   - [Ocaml](#ocaml)
   - [Plorth](#plorth)
   - [Roc](#roc)
   - [Theta](#theta)
+  - [Verlo](#verlo)
   - [Wase](#wase)
   - [xcc](#xcc)</br>
 
@@ -499,12 +499,6 @@ This repo contains a list of languages that currently compile to or have their V
 
 --------------------
 
-### <a name="nori"></a>Nori <sup>[top⇈](#contents)</sup>
-> An AI-native flat-SSA programming language with object capabilities, `secret<T>` taint tracking, tenant isolation, deterministic `.nrb` binaries, and a 10,000-run fault simulator.
-* [Nori](https://github.com/Yosefnoorani/Nori) - Zero-dependency TypeScript compiler targeting real WebAssembly (`00 61 73 6d`), shipped with CLI, MCP server, stdio LSP, and a [live browser playground](https://yosefnoorani.github.io/Nori/).
-
---------------------
-
 ### <a name="ocaml"></a>Ocaml <sup>[top⇈](#contents)</sup>
 > OCaml, originally named Objective Caml, is the main implementation of the programming language Caml, created by Xavier Leroy, Jérôme Vouillon, Damien Doligez, Didier Rémy, Ascánder Suárez and others in 1996. A member of the ML language family, OCaml extends the core Caml language with object-oriented programming constructs.
 * [Ocaml](https://github.com/SanderSpies/ocaml/tree/wasm/wasmcomp) - a fork of main repo containing work on OCaml to wasm compilation.
@@ -700,6 +694,12 @@ This repo contains a list of languages that currently compile to or have their V
 > V is a statically typed compiled programming language designed for building maintainable software.
 
 * [V](https://github.com/vlang/v) - main repository. You can try it out [here](https://play.vlang.io/)
+
+--------------------
+
+### <a name="verlo"></a>Verlo <sup>[top⇈](#contents)</sup>
+> An AI-native flat-SSA programming language with object capabilities, `secret<T>` taint tracking, tenant isolation, deterministic `.vrb` binaries, and a 10,000-run fault simulator.
+* [Verlo](https://github.com/Yosefnoorani/Verlo) - Zero-dependency TypeScript compiler targeting real WebAssembly (`00 61 73 6d`), shipped with CLI, MCP server, stdio LSP, and a [live browser playground](https://yosefnoorani.github.io/Verlo/).
 
 --------------------
 
