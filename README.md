@@ -88,6 +88,7 @@ This repo contains a list of languages that currently compile to or have their V
   - [Plorth](#plorth)
   - [Roc](#roc)
   - [Theta](#theta)
+  - [Verlo](#verlo)
   - [Wase](#wase)
   - [xcc](#xcc)</br>
 
@@ -693,6 +694,12 @@ This repo contains a list of languages that currently compile to or have their V
 > V is a statically typed compiled programming language designed for building maintainable software.
 
 * [V](https://github.com/vlang/v) - main repository. You can try it out [here](https://play.vlang.io/)
+
+--------------------
+
+### <a name="verlo"></a>Verlo <sup>[top⇈](#contents)</sup>
+> An AI-native flat-SSA programming language with object capabilities, `secret<T>` taint tracking, tenant isolation, deterministic `.vrb` binaries, and a 10,000-run fault simulator.
+* [Verlo](https://github.com/Yosefnoorani/Verlo) - Zero-dependency TypeScript compiler targeting real WebAssembly (`00 61 73 6d`), shipped with CLI, MCP server, stdio LSP, and a [live browser playground](https://yosefnoorani.github.io/Verlo/).
 
 --------------------
 
