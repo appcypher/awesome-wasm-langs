@@ -84,6 +84,7 @@ This repo contains a list of languages that currently compile to or have their V
   - [MoonBit](#moonbit)
   - [Nerd](#nerd)
   - [Nim](#nim)
+  - [Nori](#nori)
   - [Ocaml](#ocaml)
   - [Plorth](#plorth)
   - [Roc](#roc)
@@ -495,6 +496,12 @@ This repo contains a list of languages that currently compile to or have their V
 * [nlvm](https://github.com/arnetheduck/nlvm) - LLVM-based compiler for Nim with a WebAssembly target supported out of the box
 * [nwasm](https://github.com/stisa/nwasm) - a webassembly backend for nim.
 * [Nim wasm helpers](https://github.com/Feneric/nim-wasm-helpers) - a helper to set up a VM configured to build WebAssembly code using Nim.
+
+--------------------
+
+### <a name="nori"></a>Nori <sup>[top⇈](#contents)</sup>
+> An AI-native flat-SSA programming language with object capabilities, `secret<T>` taint tracking, tenant isolation, deterministic `.nrb` binaries, and a 10,000-run fault simulator.
+* [Nori](https://github.com/Yosefnoorani/Nori) - Zero-dependency TypeScript compiler targeting real WebAssembly (`00 61 73 6d`), shipped with CLI, MCP server, stdio LSP, and a [live browser playground](https://yosefnoorani.github.io/Nori/).
 
 --------------------
 
