@@ -75,6 +75,7 @@ This repo contains a list of languages that currently compile to or have their V
 - :egg: - Work in progress.
   - [Ballerina](#ballerina)
   - [BASIC](#basic)
+  - [Brakvo](#brakvo)
   - [Co](#co)
   - [Faust](#faust)
   - [Forest](#forest)
@@ -146,6 +147,14 @@ This repo contains a list of languages that currently compile to or have their V
 * [basicwasm](https://github.com/navionguy/basicwasm) - a GWBasic interpreter compiled to WASM with a Web UI.
 * [EndBASIC](https://github.com/endbasic/endbasic) - BASIC environment with a REPL, a web interface, a graphical console, and RPi support written in Rust. You can try it out [here](https://repl.endbasic.dev/).
 * [gobasic](https://github.com/skx/gobasic) - a BASIC interpreter written in Golang.
+
+--------------------
+
+### <a name="brakvo"></a>Brakvo<sup>[top⇈](#contents)</sup>
+
+> Brakvo is a Spanish/English programming language built with math recipes in KB instead of assets in MB, with Studio on the web and compilation to native/WASM.
+
+* [Brakvo](https://brakvo.pages.dev/?utm_source=awesome-wasm-langs&utm_medium=directory&utm_campaign=promo_tanda2) - free editor, Studio and free plan with 1506 libraries.
 
 --------------------
 
