@@ -47,6 +47,7 @@ This repo contains a list of languages that currently compile to or have their V
   - [Eclair](#eclair)
   - [Eel](#eel)
   - [Elixir](#elixir)
+  - [Elysium](#elysium)
   - [Janet](#janet)
   - [Java](#java)
   - [JavaScript](#javascript)
@@ -282,6 +283,12 @@ This repo contains a list of languages that currently compile to or have their V
 > Elixir builds on top of Erlang and shares the same abstractions for building distributed, fault-tolerant applications.
 * ~[Firefly](https://github.com/GetFirefly/firefly) - An alternative BEAM implementation (with AOT compiler) designed for WebAssembly. [Unmaintained]~
 * ~[ElixirWasm](https://github.com/jamen/elixir-wasm) - an elixir compiler for wasm. [Unmaintained]~
+
+--------------------
+
+### <a name="elysium"></a>Elysium <sup>[top⇈](#contents)</sup>
+> Elysium is one language compiled to native code, the web, Flutter, SwiftUI and Jetpack Compose, with the same output on every target.
+* [Elysium](https://github.com/imstevetran/elysium) - The compiler: `--target webgpu` builds a program (a game, say) as WebAssembly that draws with WebGPU.
 
 --------------------
 
