@@ -70,6 +70,7 @@ This repo contains a list of languages that currently compile to or have their V
   - [V](#v)
   - [Virgil](#virgil)
   - [Wa](#wa)
+  - [WATT](#watt)
   - [Wonkey](#wonkey)
 
 - :egg: - Work in progress.
@@ -737,6 +738,13 @@ This repo contains a list of languages that currently compile to or have their V
 ### <a name="wase"></a>Wase <sup>[top⇈](#contents)</sup>
 > WASE: WebAssembly made easy. Wase is a language, which tries to make WASM easy to write. The language maps closely to WebAssembly, and compiles directly to Wasm bytecode. Has strong typing with type inference.
 * [Wase](https://github.com/area9innovation/wase) - main repository.
+
+--------------------
+
+### <a name="watt"></a>WATT <sup>[top⇈](#contents)</sup>
+> WATT (WebAssembly Typed Text) adds semantic types, embedded tests, and contracts to WebAssembly text format (WAT). Its compiler generates standard WebAssembly modules without requiring a separate language runtime.
+* [WATT](https://github.com/sendanor/watt) - main repository.
+* [Online playground](https://wattlang.site/playground) - browser-based compiler and test runner.
 
 --------------------
 
