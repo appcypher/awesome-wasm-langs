@@ -47,6 +47,7 @@ This repo contains a list of languages that currently compile to or have their V
   - [Eclair](#eclair)
   - [Eel](#eel)
   - [Elixir](#elixir)
+  - [Hece](#hece)
   - [Janet](#janet)
   - [Java](#java)
   - [JavaScript](#javascript)
@@ -333,6 +334,12 @@ This repo contains a list of languages that currently compile to or have their V
 * ~[HaskellWasm](https://github.com/haskell-wasm/wasm) - a Haskell compiler infrastructure for generating WebAssembly. [Unmaintained]~
 * [haskell-wasm](https://github.com/SPY/haskell-wasm) - Haskell WebAssembly Toolkit. It includes Language helpers and a fully spec-compatible WASM interpreter.
 * [wasm-cross](https://github.com/WebGHC/wasm-cross) - A toolchain for cross compiling C and Haskell to WebAssembly, using the WebGHC and LLVM.
+
+--------------------
+
+### <a name="hece"></a>Hece <sup>[top⇈](#contents)</sup>
+> Hece (Turkish Lang) is a statically typed programming language with Turkish keywords.
+* [Turkish Lang](https://github.com/osmantugraseker35-lab/turkish-lang) - A Rust compiler targeting WebAssembly GC that runs in the browser and on the command line.
 
 --------------------
 
